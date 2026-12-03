@@ -1,0 +1,746 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffafd;
+  color: #684354;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* HEADER */
+.header {
+  min-height: 95px;
+  padding: 20px 7%;
+  background: #f2b6ce;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header h1 {
+  color: #684354;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.header nav {
+  display: flex;
+  gap: 18px;
+}
+
+.header nav button {
+  background: transparent;
+  border: none;
+  color: #684354;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px;
+}
+
+/* BERANDA */
+.home-page {
+  max-width: 1250px;
+  margin: auto;
+  padding: 45px 35px 70px;
+}
+
+.welcome-section {
+  text-align: center;
+  padding: 55px 20px;
+  background: #fff0f6;
+  border-radius: 20px;
+}
+
+.welcome-section h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.welcome-section p {
+  font-size: 17px;
+  color: #8c6879;
+}
+
+.search-box {
+  max-width: 650px;
+  display: flex;
+  margin: 30px auto 0;
+  gap: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 16px 20px;
+  border: 1px solid #e9c6d6;
+  border-radius: 10px;
+  font-size: 15px;
+  outline-color: #d985a9;
+}
+
+.search-box button {
+  background: #d985a9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0 30px;
+  font-weight: bold;
+}
+
+.catalog-section {
+  padding: 65px 0;
+}
+
+.section-heading h2,
+.how-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-heading p,
+.how-section > p {
+  color: #987b89;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 15px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.category-tabs button {
+  padding: 12px 24px;
+  border: 1px solid #e7c2d3;
+  border-radius: 25px;
+  background: white;
+  color: #805b6d;
+  font-size: 15px;
+}
+
+.category-tabs button.active {
+  background: #d985a9;
+  border-color: #d985a9;
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #f0d7e2;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(104, 67, 84, 0.06);
+}
+
+.product-image {
+  height: 210px;
+  background: #fff5f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-card-content {
+  padding: 20px;
+}
+
+.product-category {
+  color: #ad7290;
+  font-size: 14px;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.product-price {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.available-status {
+  color: #43875b;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.product-card-content button {
+  width: 100%;
+  background: #d985a9;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 13px;
+  font-weight: bold;
+}
+
+.empty-products {
+  padding: 25px;
+  color: #987b89;
+}
+
+/* CARA MEMINJAM */
+.how-section {
+  padding: 45px 0 65px;
+  text-align: center;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.how-card {
+  background: #fff5f8;
+  padding: 35px 25px;
+  border-radius: 16px;
+  border: 1px solid #f1d6e2;
+}
+
+.how-card span {
+  color: #d985a9;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.how-card h3 {
+  margin: 15px 0;
+  font-size: 21px;
+}
+
+.how-card p {
+  color: #8c6879;
+  line-height: 1.6;
+}
+
+/* CTA DAN FOOTER */
+.home-loan-cta {
+  text-align: center;
+  padding: 45px 20px;
+  background: #f8dce9;
+  border-radius: 18px;
+}
+
+.home-loan-cta h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.home-loan-cta p {
+  margin-bottom: 22px;
+}
+
+.home-loan-cta button {
+  padding: 16px 35px;
+  background: #d985a9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  background: #f2b6ce;
+  padding: 35px 20px;
+  color: #684354;
+}
+
+.footer h2 {
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin-bottom: 18px;
+}
+
+.footer span {
+  font-size: 13px;
+}
+
+/* DETAIL BARANG */
+.detail-title-bar {
+  text-align: center;
+  padding: 30px;
+  background: #fff0f6;
+}
+
+.detail-title-bar h1 {
+  font-size: 34px;
+}
+
+.detail-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px;
+}
+
+.back-button {
+  background: transparent;
+  border: none;
+  color: #ad7290;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.detail-hero {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  gap: 35px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.detail-product-image {
+  height: 350px;
+  background: #fff5f8;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.detail-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.detail-product-heading h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.detail-price {
+  font-size: 26px;
+  margin: 15px 0;
+  color: #b95f88;
+}
+
+.detail-description {
+  color: #8c6879;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.detail-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.info-card {
+  background: #fff5f8;
+  border: 1px solid #f0d7e2;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.info-card h3,
+.info-card h4 {
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  gap: 12px;
+  margin: 17px 0;
+  line-height: 1.6;
+}
+
+.info-row span {
+  color: #987b89;
+}
+
+.owner-profile {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.owner-profile img {
+  width: 105px;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #f2b6ce;
+}
+
+.owner-profile h4 {
+  margin-bottom: 8px;
+}
+
+.owner-profile p {
+  color: #8c6879;
+}
+
+.rental-heading {
+  font-size: 28px;
+  margin-bottom: 22px;
+}
+
+.rental-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.rental-left {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.duration-options {
+  display: flex;
+  gap: 15px;
+}
+
+.duration-options button {
+  padding: 13px 25px;
+  border: 1px solid #e7c2d3;
+  background: white;
+  border-radius: 9px;
+}
+
+.duration-options button.active {
+  background: #d985a9;
+  color: white;
+}
+
+.term-item {
+  margin: 18px 0;
+  line-height: 1.6;
+}
+
+.term-item p {
+  color: #8c6879;
+  margin-top: 6px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 23px 0;
+}
+
+.summary-row span {
+  color: #987b89;
+}
+
+.summary-status {
+  color: #43875b;
+}
+
+.total-row {
+  border-top: 1px solid #e7c2d3;
+  padding-top: 22px;
+  font-size: 21px;
+}
+
+.borrow-button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #d985a9;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* PEMINJAMAN SAYA */
+.my-loans-page {
+  max-width: 1200px;
+  margin: 45px auto;
+  padding: 0 35px 60px;
+}
+
+.loans-heading {
+  margin-bottom: 35px;
+}
+
+.loans-heading h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.loans-heading p {
+  color: #8c6879;
+  font-size: 17px;
+}
+
+.loan-tabs {
+  display: flex;
+  gap: 18px;
+  border-bottom: 2px solid #f0d4e0;
+  margin-bottom: 40px;
+}
+
+.loan-tabs button {
+  border: none;
+  background: transparent;
+  padding: 15px 22px;
+  color: #8c6879;
+  font-size: 17px;
+  border-bottom: 4px solid transparent;
+}
+
+.loan-tabs button.active {
+  color: #b95f88;
+  border-bottom-color: #d985a9;
+  font-weight: bold;
+}
+
+.loan-section {
+  margin-bottom: 45px;
+}
+
+.loan-section h3 {
+  font-size: 27px;
+  margin-bottom: 22px;
+}
+
+.loan-card {
+  display: flex;
+  gap: 28px;
+  padding: 25px;
+  background: #fff5f8;
+  border: 1px solid #f1d6e2;
+  border-radius: 18px;
+  margin-bottom: 22px;
+}
+
+.loan-image {
+  width: 220px;
+  min-width: 220px;
+  height: 190px;
+  background: #f8dce9;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.loan-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.loan-card-content {
+  flex: 1;
+}
+
+.loan-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.loan-card-heading h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.loan-card-heading p {
+  color: #8c6879;
+}
+
+.loan-status {
+  background: #f8e5c8;
+  color: #93651c;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.loan-status.completed {
+  background: #dff0df;
+  color: #43875b;
+}
+
+.loan-dates {
+  display: flex;
+  gap: 55px;
+  margin: 28px 0;
+}
+
+.loan-dates div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.loan-dates span {
+  color: #987b89;
+  font-size: 14px;
+}
+
+.loan-dates strong {
+  font-size: 16px;
+}
+
+.loan-owner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.loan-owner img {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.loan-owner span {
+  color: #684354;
+  font-weight: bold;
+}
+
+.loan-detail-button {
+  background: #d985a9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.return-reminder {
+  background: #fff0d9;
+  border: 1px solid #f0d5a6;
+  border-radius: 13px;
+  padding: 22px 25px;
+  margin-top: 20px;
+  color: #795b32;
+}
+
+.return-reminder p {
+  margin-top: 9px;
+  line-height: 1.6;
+}
+
+.empty-loans {
+  background: #fff5f8;
+  padding: 25px;
+  border-radius: 12px;
+  color: #8c6879;
+}
+
+.loan-home-button {
+  display: block;
+  margin: 45px auto 0;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 12px;
+  background: #d985a9;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-info-grid,
+  .rental-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .product-grid,
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-section h2 {
+    font-size: 27px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    padding: 15px;
+  }
+
+  .loan-card {
+    flex-direction: column;
+  }
+
+  .loan-image {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .loan-card-heading {
+    flex-direction: column;
+  }
+
+  .loan-dates {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .loan-tabs {
+    gap: 2px;
+    overflow-x: auto;
+  }
+
+  .loan-tabs button {
+    white-space: nowrap;
+    padding: 12px;
+    font-size: 14px;
+  }
+}
