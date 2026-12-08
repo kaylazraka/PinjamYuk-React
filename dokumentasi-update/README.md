@@ -34,7 +34,7 @@ Semua screenshot disimpan di folder [`docs/screenshots`](docs/screenshots).
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum beranda 360px](docs/screenshots/sebelum-01-beranda-360.png) | ![Sesudah beranda 360px](docs/screenshots/sesudah-01-beranda-360.png) |
+| ![Sebelum beranda 360px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-01-beranda-360.png) | ![Sesudah beranda 360px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-01-beranda-360.png) |
 
 Beranda tampil satu kolom produk dan tab kategori turun baris agar tidak keluar layar. Pada versi sesudah, tab kategori memiliki tinggi minimal 44px.
 
@@ -42,7 +42,7 @@ Beranda tampil satu kolom produk dan tab kategori turun baris agar tidak keluar 
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum beranda 768px](docs/screenshots/sebelum-02-beranda-768.png) | ![Sesudah beranda 768px](docs/screenshots/sesudah-02-beranda-768.png) |
+| ![Sebelum beranda 768px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-02-beranda-768.png) | ![Sesudah beranda 768px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-02-beranda-768.png) |
 
 Kartu produk tampil dua kolom, gambar tidak meluap, dan tidak ada gulir horizontal. Layout tablet sudah sesuai sejak awal, sehingga perubahan utamanya adalah penyesuaian tinggi tombol.
 
@@ -50,7 +50,7 @@ Kartu produk tampil dua kolom, gambar tidak meluap, dan tidak ada gulir horizont
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum beranda 1280px](docs/screenshots/sebelum-03-beranda-1280.png) | ![Sesudah beranda 1280px](docs/screenshots/sesudah-03-beranda-1280.png) |
+| ![Sebelum beranda 1280px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-03-beranda-1280.png) | ![Sesudah beranda 1280px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-03-beranda-1280.png) |
 
 Kartu produk tampil empat kolom dengan jarak rapi. Perbaikan pada layar kecil tidak merusak tampilan desktop.
 
@@ -58,7 +58,7 @@ Kartu produk tampil empat kolom dengan jarak rapi. Perbaikan pada layar kecil ti
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum durasi 360px](docs/screenshots/sebelum-04-detail-360-durasi.png) | ![Sesudah durasi 360px](docs/screenshots/sesudah-04-detail-360-durasi.png) |
+| ![Sebelum durasi 360px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-04-detail-360-durasi.png) | ![Sesudah durasi 360px](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-04-detail-360-durasi.png) |
 
 **Sebelum:** Kartu Durasi dan Ketentuan Peminjaman terpotong di sisi kanan layar. Teks tombol "1 Hari", "3 Hari", dan "7 Hari" pecah menjadi dua baris.
 
@@ -86,7 +86,7 @@ Kartu produk tampil empat kolom dengan jarak rapi. Perbaikan pada layar kecil ti
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum pemeriksaan scroll](docs/screenshots/sebelum-05-console-360-true.png) | ![Sesudah pemeriksaan scroll](docs/screenshots/sesudah-05-console-360-false.png) |
+| ![Sebelum pemeriksaan scroll](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-05-console-360-true.png) | ![Sesudah pemeriksaan scroll](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-05-console-360-false.png) |
 
 Pemeriksaan menggunakan kode berikut di Console:
 
@@ -100,7 +100,7 @@ Setelah perbaikan, hasilnya `false`, artinya tidak ada gulir horizontal pada leb
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum informasi barang](docs/screenshots/sebelum-06-detail-360-info.png) | ![Sesudah informasi barang](docs/screenshots/sesudah-06-detail-360-info.png) |
+| ![Sebelum informasi barang](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-06-detail-360-info.png) | ![Sesudah informasi barang](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-06-detail-360-info.png) |
 
 **Sebelum:** Kolom nilai hanya sekitar 95px karena label memakai lebar tetap 125px. Akibatnya, teks pecah menjadi banyak baris. Foto pemilik berukuran 105px juga terlalu besar untuk kartu sempit.
 
@@ -124,7 +124,7 @@ Setelah perbaikan, hasilnya `false`, artinya tidak ada gulir horizontal pada leb
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum ukuran tombol](docs/screenshots/sebelum-07-ukuran-tombol.png) | ![Sesudah ukuran tombol](docs/screenshots/sesudah-07-ukuran-tombol.png) |
+| ![Sebelum ukuran tombol](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-07-ukuran-tombol.png) | ![Sesudah ukuran tombol](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-07-ukuran-tombol.png) |
 
 **Sebelum:** Tombol yang diperiksa melalui Inspect memiliki tinggi di bawah 44px sehingga kurang nyaman ditekan dengan jari.
 
@@ -149,7 +149,7 @@ Setelah perbaikan, hasilnya `false`, artinya tidak ada gulir horizontal pada leb
 
 | Sebelum | Sesudah |
 |---|---|
-| ![Sebelum peminjaman zoom 200%](docs/screenshots/sebelum-08-pinjaman-zoom200.png) | ![Sesudah peminjaman zoom 200%](docs/screenshots/sesudah-08-pinjaman-zoom200.png) |
+| ![Sebelum peminjaman zoom 200%](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sebelum-08-pinjaman-zoom200.png) | ![Sesudah peminjaman zoom 200%](https://raw.githubusercontent.com/kaylazraka/PinjamYuk-React/main/docs/screenshots/sesudah-08-pinjaman-zoom200.png) |
 
 **Sebelum:** Pada lebar efektif sekitar 640px, gambar tetap berukuran 220px dan memakan banyak ruang. Judul "Jangka Sorong Digital" serta label tanggal menjadi terlalu banyak baris.
 
