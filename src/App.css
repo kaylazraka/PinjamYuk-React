@@ -1,14 +1,21 @@
-
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* PERBAIKAN: gambar tidak boleh melebihi wadahnya */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 body {
   font-family: Arial, sans-serif;
   background: #fffafd;
   color: #684354;
+  /* PERBAIKAN: teks panjang tidak mendorong halaman melebar */
+  overflow-wrap: break-word;
 }
 
 button {
@@ -24,6 +31,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .header h1 {
@@ -34,6 +43,7 @@ button {
 
 .header nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
 }
 
@@ -44,6 +54,9 @@ button {
   font-size: 16px;
   font-weight: bold;
   padding: 12px;
+  /* PERBAIKAN: target sentuh minimal 44px */
+  min-height: 44px;
+  min-width: 44px;
 }
 
 /* BERANDA */
@@ -94,6 +107,7 @@ button {
   border-radius: 10px;
   padding: 0 30px;
   font-weight: bold;
+  min-height: 44px;
 }
 
 .catalog-section {
@@ -125,6 +139,7 @@ button {
   background: white;
   color: #805b6d;
   font-size: 15px;
+  min-height: 44px;
 }
 
 .category-tabs button.active {
@@ -135,7 +150,7 @@ button {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -196,6 +211,7 @@ button {
   border-radius: 9px;
   padding: 13px;
   font-weight: bold;
+  min-height: 44px;
 }
 
 .empty-products {
@@ -211,7 +227,7 @@ button {
 
 .how-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
   margin-top: 35px;
 }
@@ -264,6 +280,7 @@ button {
   border-radius: 10px;
   font-size: 17px;
   font-weight: bold;
+  min-height: 44px;
 }
 
 .footer {
@@ -307,7 +324,11 @@ button {
   border: none;
   color: #ad7290;
   font-size: 16px;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
+  /* PERBAIKAN: sebelumnya tanpa padding sehingga hanya ~18px tinggi */
+  min-height: 44px;
+  padding: 10px 12px;
+  margin-left: -12px;
 }
 
 .detail-hero {
@@ -350,7 +371,7 @@ button {
 
 .detail-info-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
   margin-bottom: 45px;
 }
@@ -360,6 +381,7 @@ button {
   border: 1px solid #f0d7e2;
   border-radius: 16px;
   padding: 28px;
+  min-width: 0;
 }
 
 .info-card h3,
@@ -370,7 +392,7 @@ button {
 
 .info-row {
   display: grid;
-  grid-template-columns: 125px 1fr;
+  grid-template-columns: 125px minmax(0, 1fr);
   gap: 12px;
   margin: 17px 0;
   line-height: 1.6;
@@ -386,9 +408,14 @@ button {
   gap: 22px;
 }
 
+.owner-profile > div {
+  min-width: 0;
+}
+
 .owner-profile img {
   width: 105px;
   height: 105px;
+  flex-shrink: 0;
   object-fit: cover;
   border-radius: 50%;
   background: #f2b6ce;
@@ -409,7 +436,7 @@ button {
 
 .rental-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
 
@@ -417,15 +444,21 @@ button {
   display: flex;
   flex-direction: column;
   gap: 22px;
+  min-width: 0;
 }
 
+/* PERBAIKAN: tombol durasi boleh turun baris dan tidak terhimpit */
 .duration-options {
   display: flex;
-  gap: 15px;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .duration-options button {
-  padding: 13px 25px;
+  flex: 1 1 80px;
+  min-height: 44px;
+  padding: 12px 16px;
+  white-space: nowrap;
   border: 1px solid #e7c2d3;
   background: white;
   border-radius: 9px;
@@ -477,6 +510,7 @@ button {
   font-size: 16px;
   font-weight: bold;
   margin-top: 15px;
+  min-height: 48px;
 }
 
 /* PEMINJAMAN SAYA */
@@ -514,6 +548,7 @@ button {
   color: #8c6879;
   font-size: 17px;
   border-bottom: 4px solid transparent;
+  min-height: 44px;
 }
 
 .loan-tabs button.active {
@@ -561,6 +596,7 @@ button {
 
 .loan-card-content {
   flex: 1;
+  min-width: 0;
 }
 
 .loan-card-heading {
@@ -596,7 +632,8 @@ button {
 
 .loan-dates {
   display: flex;
-  gap: 55px;
+  flex-wrap: wrap;
+  gap: 24px 55px;
   margin: 28px 0;
 }
 
@@ -642,6 +679,7 @@ button {
   padding: 13px 22px;
   font-size: 15px;
   font-weight: bold;
+  min-height: 44px;
 }
 
 .return-reminder {
@@ -675,46 +713,29 @@ button {
   color: white;
   font-size: 17px;
   font-weight: bold;
+  min-height: 44px;
 }
+
+/* ============ RESPONSIF ============ */
 
 @media (max-width: 900px) {
   .product-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .detail-hero {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .detail-info-grid,
   .rental-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
-@media (max-width: 600px) {
-  .header {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .product-grid,
-  .how-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .welcome-section h2 {
-    font-size: 27px;
-  }
-
-  .search-box {
-    flex-direction: column;
-  }
-
-  .search-box button {
-    padding: 15px;
-  }
-
+/* PERBAIKAN: kartu peminjaman bertumpuk mulai 720px
+   (sebelumnya 600px, sempit saat zoom 200%) */
+@media (max-width: 720px) {
   .loan-card {
     flex-direction: column;
   }
@@ -731,6 +752,106 @@ button {
   .loan-dates {
     flex-direction: column;
     gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .product-grid,
+  .how-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-page {
+    padding: 24px 16px 48px;
+  }
+
+  .welcome-section {
+    padding: 36px 16px;
+  }
+
+  .welcome-section h2 {
+    font-size: 27px;
+  }
+
+  .section-heading h2,
+  .how-section h2 {
+    font-size: 26px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    padding: 15px;
+  }
+
+  /* Detail barang */
+  .detail-title-bar {
+    padding: 20px 16px;
+  }
+
+  .detail-title-bar h1 {
+    font-size: 26px;
+  }
+
+  .detail-page {
+    padding: 20px 16px;
+  }
+
+  .detail-product-image {
+    height: 260px;
+    padding: 16px;
+  }
+
+  .detail-product-heading h2 {
+    font-size: 26px;
+  }
+
+  .info-card {
+    padding: 20px;
+  }
+
+  /* PERBAIKAN: label di atas, nilai di bawah */
+  .info-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .owner-profile {
+    gap: 16px;
+  }
+
+  .owner-profile img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .rental-heading {
+    font-size: 24px;
+  }
+
+  .total-row {
+    font-size: 18px;
+  }
+
+  /* Peminjaman saya */
+  .my-loans-page {
+    margin: 28px auto;
+    padding: 0 16px 48px;
+  }
+
+  .loans-heading h2 {
+    font-size: 30px;
+  }
+
+  .loan-card {
+    padding: 18px;
   }
 
   .loan-tabs {
